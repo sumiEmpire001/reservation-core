@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.12)
+project(reservation_core_cpp LANGUAGES CXX)
+add_executable(reservation_core_test tests/test.cpp)
+target_include_directories(reservation_core_test PRIVATE include)
+set_target_properties(reservation_core_test PROPERTIES CXX_STANDARD 11 CXX_STANDARD_REQUIRED YES CXX_EXTENSIONS NO)
+enable_testing()
+add_test(NAME reservation_core_test COMMAND reservation_core_test)
